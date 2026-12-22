@@ -1,0 +1,16 @@
+langgraph
+langchain
+langchain-openai
+langchain-community
+langchain-text-splitters
+openai
+fastapi
+uvicorn
+streamlit
+sqlalchemy
+psycopg2-binary
+elasticsearch
+pydantic
+python-dotenv
+pandas
+langchain-ollama
